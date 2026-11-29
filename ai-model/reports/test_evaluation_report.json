@@ -1,0 +1,64 @@
+{
+  "evaluation_split": "test",
+  "sample_count": 20,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "evaluation_duration_seconds": 17.01,
+  "inference_speed_ms": {
+    "preprocess": 2.3794900000211783,
+    "inference": 24.738745000013296,
+    "postprocess": 3.3645900000010442
+  },
+  "overall_metrics": {
+    "box_precision": 0.9921,
+    "box_recall": 1.0,
+    "box_mAP50": 1.0,
+    "box_mAP50_95": 0.9683,
+    "mask_precision": 0.9921,
+    "mask_recall": 1.0,
+    "mask_mAP50": 1.0,
+    "mask_mAP50_95": 0.8496
+  },
+  "per_class": {
+    "worker": {
+      "box_mAP50_95": 1.0,
+      "mask_mAP50_95": 0.7735
+    },
+    "hardhat": {
+      "box_mAP50_95": 1.0,
+      "mask_mAP50_95": 0.6122
+    },
+    "safety_vest": {
+      "box_mAP50_95": 0.9856,
+      "mask_mAP50_95": 0.7276
+    },
+    "machinery": {
+      "box_mAP50_95": 1.0,
+      "mask_mAP50_95": 1.0
+    },
+    "structural_column": {
+      "box_mAP50_95": 0.935,
+      "mask_mAP50_95": 0.84
+    },
+    "structural_beam": {
+      "box_mAP50_95": 0.8873,
+      "mask_mAP50_95": 0.8511
+    },
+    "structural_slab": {
+      "box_mAP50_95": 0.9,
+      "mask_mAP50_95": 1.0
+    },
+    "rebar_bundle": {
+      "box_mAP50_95": 0.9749,
+      "mask_mAP50_95": 0.9112
+    },
+    "scaffolding": {
+      "box_mAP50_95": 1.0,
+      "mask_mAP50_95": 0.9042
+    },
+    "barrier": {
+      "box_mAP50_95": 1.0,
+      "mask_mAP50_95": 0.8764
+    }
+  }
+}

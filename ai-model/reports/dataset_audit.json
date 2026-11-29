@@ -1,0 +1,1107 @@
+{
+  "dataset_version": "v1.0",
+  "splits": {
+    "train": {
+      "image_count": 120,
+      "total_instances": 866
+    },
+    "val": {
+      "image_count": 30,
+      "total_instances": 216
+    },
+    "test": {
+      "image_count": 20,
+      "total_instances": 144
+    }
+  },
+  "class_counts": {
+    "worker": {
+      "train": 120,
+      "val": 30,
+      "test": 20,
+      "total": 170
+    },
+    "hardhat": {
+      "train": 120,
+      "val": 30,
+      "test": 20,
+      "total": 170
+    },
+    "safety_vest": {
+      "train": 120,
+      "val": 30,
+      "test": 20,
+      "total": 170
+    },
+    "machinery": {
+      "train": 96,
+      "val": 24,
+      "test": 16,
+      "total": 136
+    },
+    "structural_column": {
+      "train": 60,
+      "val": 15,
+      "test": 10,
+      "total": 85
+    },
+    "structural_beam": {
+      "train": 80,
+      "val": 20,
+      "test": 14,
+      "total": 114
+    },
+    "structural_slab": {
+      "train": 60,
+      "val": 15,
+      "test": 10,
+      "total": 85
+    },
+    "rebar_bundle": {
+      "train": 40,
+      "val": 10,
+      "test": 6,
+      "total": 56
+    },
+    "scaffolding": {
+      "train": 90,
+      "val": 22,
+      "test": 15,
+      "total": 127
+    },
+    "barrier": {
+      "train": 80,
+      "val": 20,
+      "test": 13,
+      "total": 113
+    }
+  },
+  "integrity": {
+    "corrupted_images": 0,
+    "missing_labels": 0,
+    "empty_labels": 0,
+    "invalid_polygons": 0
+  },
+  "dimensions": [
+    {
+      "file": "site_train_0000.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0001.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0002.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0003.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0004.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0005.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0006.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0007.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0008.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0009.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0010.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0011.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0012.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0013.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0014.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0015.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0016.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0017.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0018.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0019.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0020.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0021.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0022.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0023.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0024.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0025.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0026.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0027.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0028.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0029.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0030.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0031.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0032.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0033.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0034.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0035.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0036.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0037.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0038.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0039.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0040.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0041.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0042.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0043.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0044.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0045.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0046.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0047.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0048.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0049.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0050.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0051.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0052.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0053.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0054.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0055.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0056.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0057.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0058.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0059.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0060.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0061.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0062.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0063.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0064.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0065.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0066.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0067.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0068.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0069.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0070.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0071.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0072.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0073.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0074.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0075.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0076.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0077.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0078.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0079.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0080.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0081.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0082.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0083.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0084.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0085.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0086.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0087.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0088.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0089.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0090.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0091.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0092.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0093.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0094.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0095.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0096.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0097.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0098.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0099.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0100.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0101.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0102.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0103.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0104.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0105.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0106.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0107.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0108.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0109.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0110.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0111.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0112.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0113.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0114.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0115.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0116.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0117.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0118.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_train_0119.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0000.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0001.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0002.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0003.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0004.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0005.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0006.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0007.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0008.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0009.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0010.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0011.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0012.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0013.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0014.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0015.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0016.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0017.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0018.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0019.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0020.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0021.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0022.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0023.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0024.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0025.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0026.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0027.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0028.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_val_0029.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0000.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0001.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0002.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0003.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0004.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0005.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0006.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0007.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0008.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0009.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0010.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0011.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0012.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0013.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0014.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0015.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0016.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0017.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0018.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    },
+    {
+      "file": "site_test_0019.jpg",
+      "width": 640,
+      "height": 640,
+      "channels": 3
+    }
+  ]
+}

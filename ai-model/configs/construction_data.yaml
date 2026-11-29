@@ -1,0 +1,15 @@
+path: D:/Odisha AI/NIRMAANIQ/NIRMAANIQ/ai-model/datasets/processed/v1.0
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: worker
+  1: hardhat
+  2: safety_vest
+  3: machinery
+  4: structural_column
+  5: structural_beam
+  6: structural_slab
+  7: rebar_bundle
+  8: scaffolding
+  9: barrier
